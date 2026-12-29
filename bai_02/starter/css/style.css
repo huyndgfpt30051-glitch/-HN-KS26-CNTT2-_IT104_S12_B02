@@ -137,7 +137,7 @@ img {
 
 /* Điện thoại (quy tắc gốc): khung lọc ẩn, lưới một cột, nút Thêm vào giỏ */
 main {
-  padding:  16px; 
+  padding: 16px;
 }
 
 .filter-panel {
@@ -172,16 +172,18 @@ main {
   color: #ffffff;
   background-color: #1d4ed8;
 }
-@media (min-width: 768px){
-  .site-header{
+
+/* Từ 768 px: tăng lề phần đầu trang và nội dung chính, lưới hai cột */
+@media (min-width: 768px) {
+  .site-header {
     padding: 12px 32px;
   }
- 
-  .product-card{
+
+  .product-card {
     flex-basis: 40%;
   }
-  main{
-  padding: 24px 32px; 
-  }
 
+  main {
+    padding: 24px 32px;
+  }
 }
